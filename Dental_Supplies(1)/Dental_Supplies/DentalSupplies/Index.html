@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="HomePage.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <title>Dental Supplies</title>
+  </head>
+  <body>
+    <nav class="sidebar close">
+      <header>
+        <div class="image-text">
+          <span class="image">
+            <img src="Images/Justlogo.png" alt="logo" />
+          </span>
+          <div class="text header-text">
+            <span class="name">DENTAL SUPPLIES</span>
+            <span class="slogan"> Smart Software, Happy Smiles</span>
+          </div>
+        </div>
+        <i class="bx bx-right-arrow-circle toggle"></i>
+      </header>
+      <br />
+      <div class="menu-bar">
+        <div class="menu">
+          <li class="search-box">
+            <i class="bx bx-search-alt icon"></i>
+            <input type="search" placeholder="Search..." />
+          </li>
+          <ul class="menu-links">
+            <li class="nav-link">
+              <a href="#">
+                <i class="bx bx-home-smile icon"></i>
+                <span class="text nav-text">Home</span>
+              </a>
+            </li>
+            <li class="nav-link">
+              <a href="#">
+                <i class="bx bx-bookmark-heart icon"></i>
+                <span class="text nav-text">Favorites</span>
+              </a>
+            </li>
+            <li class="nav-link">
+              <a href="#">
+                <i class="bx bx-star icon"></i>
+                <span class="text nav-text">Mission</span>
+              </a>
+            </li>
+            <li class="nav-link">
+              <a href="#">
+                <i class="bx bx-bulb icon"></i>
+                <span class="text nav-text">Vision</span>
+              </a>
+            </li>
+            <li class="nav-link">
+              <a href="LogIn/login.html">
+                <i class="bx bx-log-in-circle icon"></i>
+                <span class="text nav-text">Login</span>
+              </a>
+            </li>
+            <li class="nav-link">
+              <a href="Register/Register.html">
+                <i class="bx bx-registered icon"></i>
+                <span class="text nav-text">Sign Up</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="bottom-content">
+          <li class="">
+            <a href="#">
+              <i class="bx bx-log-out-circle icon"></i>
+              <span class="text nav-text">Log Out</span>
+            </a>
+          </li>
+          <li class="mode">
+            <div class="moon-sun">
+              <i class="bx bx-moon icon moon"></i>
+              <i class="bx bx-sun icon sun"></i>
+            </div>
+            <span class="mode-text text">Dark Mode</span>
+            <div class="toggle-switch">
+              <span class="switch"></span>
+            </div>
+          </li>
+        </div>
+      </div>
+    </nav>
+
+    <section class="home">
+      <div class="text">Home Page</div>
+    </section>
+
+    <section class="container-img">
+      <div class="slider-wrapper">
+        <div class="slider">
+          <img id="slide-1" src="Images/fresas.jpg" alt="" />
+          <img id="slide-2" src="Images/resina.jpg" alt="" />
+          <img id="slide-3" src="Images/glue.png" alt="" />
+        </div>
+        <div class="slider-nav">
+          <a href="#slide-1"></a>
+          <a href="#slide-2"></a>
+          <a href="#slide-3"></a>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
